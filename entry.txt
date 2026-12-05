@@ -1,0 +1,4 @@
+The Room Remembers
+Hook: Every tenant leaves one thing behind, and the next tenant's whole story depends on what the last one forgot.
+Core loop: In the first thirty seconds you meet your first tenant, hand them the single object already in the room, and watch what they do with it.
+Why replay: Each run deals a new chain of strangers and keepsakes, so the same bare room becomes a comedy, a heist, or a haunting — and every object remembers each hand it passed through.
